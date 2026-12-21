@@ -1,0 +1,30 @@
+[
+  {
+    "kind": "income",
+    "name": "월급"
+  },
+  {
+    "kind": "income",
+    "name": "용돈"
+  },
+  {
+    "kind": "expense",
+    "name": "식비"
+  },
+  {
+    "kind": "expense",
+    "name": "교통"
+  },
+  {
+    "kind": "expense",
+    "name": "생활"
+  },
+  {
+    "kind": "expense",
+    "name": "문화"
+  },
+  {
+    "kind": "both",
+    "name": "기타"
+  }
+]

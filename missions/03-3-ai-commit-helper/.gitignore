@@ -1,0 +1,6 @@
+# API 키가 든 파일은 절대 커밋하지 않습니다
+.env
+
+__pycache__/
+*.py[cod]
+.venv/
