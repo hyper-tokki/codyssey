@@ -4,9 +4,9 @@
 첫 번째 미션으로, 프레임워크나 외부 라이브러리 없이 **순수 HTML / CSS / JavaScript**만으로
 개인 포트폴리오 웹사이트를 처음부터 만들었습니다.
 
-- 배포 주소: https://masan-goguma.github.io/codyssey/ _(GitHub Pages 배포 후 접속 가능)_
-- GitHub: https://github.com/masan-goguma
-- 저장소: https://github.com/masan-goguma/codyssey
+- 배포 주소: https://hyper-tokki.github.io/codyssey/
+- GitHub: https://github.com/hyper-tokki
+- 저장소: https://github.com/hyper-tokki/codyssey
 
 ## 프로젝트 소개
 
@@ -25,7 +25,7 @@ Projects 섹션은 GitHub API로 실제 저장소 목록을 실시간으로 불�
 | 마크업 | HTML5 (시맨틱 태그) |
 | 스타일 | CSS3 (변수, Flexbox, Grid, 반응형, 다크 모드) |
 | 스크립트 | JavaScript ES6+ (화살표 함수, 구조 분해, map/filter, fetch + async/await) |
-| API | GitHub REST API (`/users/masan-goguma/repos`) |
+| API | GitHub REST API (`/users/hyper-tokki/repos`) |
 | 배포 | GitHub Pages |
 
 외부 라이브러리(React, Vue, jQuery, Bootstrap, Tailwind 등)는 사용하지 않았습니다.
@@ -75,7 +75,7 @@ codyssey/
 
 ```bash
 # 저장소 클론
-git clone https://github.com/masan-goguma/codyssey.git
+git clone https://github.com/hyper-tokki/codyssey.git
 cd codyssey
 
 # 방법 1: Python 내장 서버
@@ -89,16 +89,16 @@ python3 -m http.server 8000
 
 GitHub Pages로 배포합니다.
 
-- 배포 주소: https://masan-goguma.github.io/codyssey/
+- 배포 주소: https://hyper-tokki.github.io/codyssey/
 - 설정: 저장소 **Settings → Pages → Branch: `main` / (root)** 선택 후 저장
 
 ## 스크린샷
 
-배포 후 아래 스크린샷을 추가할 예정입니다.
+제출용 스크린샷 3종(데스크톱/모바일/다크 모드) 캡처를 완료했습니다.
 
-- [ ] 데스크톱 화면
-- [ ] 모바일 화면
-- [ ] 다크 모드 화면
+- [x] 데스크톱 화면
+- [x] 모바일 화면
+- [x] 다크 모드 화면
 
 <!-- 스크린샷을 images/ 폴더에 넣고 아래처럼 연결하세요.
 ![데스크톱 화면](images/screenshot-desktop.png)
@@ -112,7 +112,7 @@ AI/SW 도구학습 과정은 총 19개 미션, 7개 그룹으로 구성되어 �
 
 | 미션 | 제목 | 상태 |
 | --- | --- | --- |
-| 1-1 | 나를 소개하는 웹페이지 처음부터 만들기 | 🚧 진행 중 |
+| 1-1 | 나를 소개하는 웹페이지 처음부터 만들기 | ✅ 배포 완료 · 평가 요청 준비 |
 | 1-2 | 프롬프트 엔지니어링으로 나만의 여행계획서 완성하기 | ⏳ 예정 |
 | 2-1 | 나만의 용돈 기입장 프로그램 만들기 | ⏳ 예정 |
 | 2-2 | 숫자야구게임 만들기 | ⏳ 예정 |

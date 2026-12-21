@@ -4,7 +4,7 @@
 // 이 흐름이 나중에 배울 React의 상태-렌더링 개념의 기초가 된다.
 // ============================================================
 
-const GITHUB_USERNAME = "masan-goguma";
+const GITHUB_USERNAME = "hyper-tokki";
 const GITHUB_API_URL = `https://api.github.com/users/${GITHUB_USERNAME}/repos?sort=updated&per_page=100`;
 const THEME_STORAGE_KEY = "portfolio-theme";
 
