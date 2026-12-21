@@ -1,0 +1,11 @@
+# 샘플 데이터와 실행 결과물은 저장소에 남기지 않는다 (생성 스크립트만 유지)
+sample_data/
+archive/
+backups/
+*.zip
+
+# 실제 실행 로그는 커밋하지 않는다 (.gitkeep만 유지)
+data_cleanup/logs/*.log
+
+__pycache__/
+*.pyc

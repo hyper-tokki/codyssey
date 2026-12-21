@@ -1,0 +1,16 @@
+# systemd timer 예시 — system-monitor.service 를 5분 간격으로 실행
+# (예시 파일일 뿐, 자동 등록되지 않음. 등록 방법은 .service 파일 주석 참고)
+
+[Unit]
+Description=Run system monitor every 5 minutes
+
+[Timer]
+# 부팅 후 1분 뒤 첫 실행, 이후 서비스 종료 시점부터 5분 간격 반복
+OnBootSec=1min
+OnUnitActiveSec=5min
+# 전원이 꺼져 있어 놓친 실행은 다음 부팅 때 한 번 보충 실행
+Persistent=true
+Unit=system-monitor.service
+
+[Install]
+WantedBy=timers.target

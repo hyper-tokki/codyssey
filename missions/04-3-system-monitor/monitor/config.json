@@ -1,0 +1,17 @@
+{
+    "cpu_sample_interval_sec": 0.5,
+    "disk_paths": [
+        "/"
+    ],
+    "log": {
+        "backup_count": 5,
+        "file": "logs/monitor.log",
+        "max_bytes": 1048576
+    },
+    "thresholds": {
+        "cpu_percent": 80,
+        "disk_percent": 90,
+        "memory_percent": 85
+    },
+    "top_process_count": 5
+}

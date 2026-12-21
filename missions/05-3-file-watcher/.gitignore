@@ -1,0 +1,5 @@
+# 실제 감시 이력은 커밋하지 않는다(.gitkeep만 유지)
+file_watcher/data/*
+!file_watcher/data/.gitkeep
+__pycache__/
+*.pyc

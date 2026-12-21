@@ -1,0 +1,22 @@
+# systemd service 예시 — 시스템 점검을 1회 실행하는 단위 (예시 파일일 뿐, 자동 등록되지 않음)
+#
+# 등록 방법 (사용자 단위 기준, 직접 확인 후 수동으로):
+#   1. 아래 YOUR_USER 경로를 실제 설치 경로로 바꾼다.
+#   2. 이 파일과 system-monitor.timer 를 ~/.config/systemd/user/ 에 복사한다.
+#   3. systemctl --user daemon-reload
+#   4. systemctl --user enable --now system-monitor.timer
+#   5. systemctl --user list-timers system-monitor.timer 로 다음 실행 시각 확인
+# 해제는 `systemctl --user disable --now system-monitor.timer` 후 파일 삭제.
+#
+# 임계값 초과 시 monitor.py가 종료 코드 1을 반환하므로 이 서비스는
+# failed 상태가 된다. `systemctl --user status system-monitor.service` 와
+# `journalctl --user -u system-monitor.service` 로 경고 이력을 볼 수 있고,
+# OnFailure= 로 알림용 서비스를 연결하는 확장도 가능하다.
+
+[Unit]
+Description=Codyssey system monitor (one-shot check)
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /home/YOUR_USER/workspace/codyssey/missions/04-3-system-monitor/monitor/monitor.py

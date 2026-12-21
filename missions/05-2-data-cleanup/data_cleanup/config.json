@@ -1,0 +1,9 @@
+{
+  "target_dir": "../sample_data",
+  "retention_days": 30,
+  "mode": "archive",
+  "archive_dir": "../archive",
+  "backup_dir": "../backups",
+  "log_dir": "./logs",
+  "include_hidden": false
+}
