@@ -163,3 +163,13 @@ python3 -m unittest discover -s tests -v
 (`/`, 홈, 시스템 디렉터리), `--execute` 시 백업 zip 생성, archive 이동,
 delete/compress, 숨김·심볼릭 링크 정책 등을 검증합니다.
 실제 샘플 실행 출력은 [docs/test-result.md](docs/test-result.md)에 기록했습니다.
+
+## 스크린샷
+
+샘플 생성 후 dry-run (대상 3개, 실제 삭제/이동 없음):
+
+![dry-run 실행 화면](screenshots/dry-run.svg)
+
+`--execute` 실제 실행 (백업 zip 생성 후 archive 이동, 성공 3개):
+
+![execute 실행 화면](screenshots/execute.svg)

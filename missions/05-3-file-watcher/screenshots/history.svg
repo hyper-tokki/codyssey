@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="918" height="368" viewBox="0 0 918 368" role="img">
+<title>미션 5-3 · 생성→수정→이름변경→삭제 이력</title>
+<rect width="918" height="368" rx="10" fill="#1e1e2e"/>
+<path d="M0 38 V10 Q0 0 10 0 H908 Q918 0 918 10 V38 Z" fill="#181825"/>
+<circle cx="22" cy="19" r="6" fill="#f38ba8"/>
+<circle cx="44" cy="19" r="6" fill="#f9e2af"/>
+<circle cx="66" cy="19" r="6" fill="#a6e3a1"/>
+<text x="459" y="24" text-anchor="middle" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="13" fill="#a6adc8">미션 5-3 · 생성→수정→이름변경→삭제 이력</text>
+<text x="18" y="66" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#a6e3a1">$ python3 -m file_watcher.watcher watch /tmp/watch-demo --hash --interval 0.3 --debounce 0.2 --duration 9</text>
+<text x="18" y="86" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#a6e3a1">  --history-file /tmp/watch-demo-history.jsonl</text>
+<text x="18" y="106" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">감시 시작: /tmp/watch-demo (하위 폴더 포함, 간격 0.3초, 디바운스 0.2초, 해시 사용)</text>
+<text x="18" y="126" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">이력 파일: /tmp/watch-demo-history.jsonl / 종료: Ctrl+C</text>
+<text x="18" y="146" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">2026-12-21T12:49:13+00:00  created   memo.txt  (40B)  sha256:- -&gt; 02e72014a331</text>
+<text x="18" y="166" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">2026-12-21T12:49:15+00:00  modified  memo.txt  (90B)  sha256:02e72014a331 -&gt; 6ef05ab05ea9</text>
+<text x="18" y="186" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">2026-12-21T12:49:17+00:00  renamed   memo.txt -&gt; note.txt  (90B)  sha256:6ef05ab05ea9 -&gt; 6ef05ab05ea9</text>
+<text x="18" y="206" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">2026-12-21T12:49:18+00:00  deleted   note.txt  (90B)  sha256:6ef05ab05ea9 -&gt; -</text>
+<text x="18" y="226" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">감시 종료: 총 4건 기록 (/tmp/watch-demo-history.jsonl)</text>
+<text x="18" y="246" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#a6e3a1">$ python3 -m file_watcher.watcher history --history-file /tmp/watch-demo-history.jsonl</text>
+<text x="18" y="266" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">2026-12-21T12:49:13+00:00  created   memo.txt  (40B)  sha256:- -&gt; 02e72014a331</text>
+<text x="18" y="286" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">2026-12-21T12:49:15+00:00  modified  memo.txt  (90B)  sha256:02e72014a331 -&gt; 6ef05ab05ea9</text>
+<text x="18" y="306" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">2026-12-21T12:49:17+00:00  renamed   memo.txt -&gt; note.txt  (90B)  sha256:6ef05ab05ea9 -&gt; 6ef05ab05ea9</text>
+<text x="18" y="326" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">2026-12-21T12:49:18+00:00  deleted   note.txt  (90B)  sha256:6ef05ab05ea9 -&gt; -</text>
+<text x="18" y="346" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">총 4건</text>
+</svg>

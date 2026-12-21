@@ -129,8 +129,11 @@ users ──< follows >── users (팔로워 N : 팔로잉 N, 자기 팔로우
 
 ## 스크린샷
 
-- [ ] 로그인/회원가입 화면
-- [ ] 팔로우 피드 화면
-- [ ] 프로필 화면
-
+로컬 서버에 테스트 계정 2개를 가입시켜 글쓰기/팔로우 후 캡처했습니다.
 실제 개인정보는 사용하지 않으며, 테스트 계정(`@example.com`)만 사용합니다.
+
+![로그인/회원가입 화면](screenshots/login.svg)
+
+![팔로우 피드 화면](screenshots/feed.svg)
+
+![프로필 화면](screenshots/profile.svg)

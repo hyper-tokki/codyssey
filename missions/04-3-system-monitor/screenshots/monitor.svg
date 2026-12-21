@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="653" height="446" viewBox="0 0 653 446" role="img" aria-label="04-3 시스템 모니터 — 기본 설정 실행">
+<title>04-3 시스템 모니터 — 기본 설정 실행</title>
+<rect width="653" height="446" rx="10" fill="#1e1e2e" stroke="#313244" stroke-width="1"/>
+<path d="M0 10 a10 10 0 0 1 10 -10 h633 a10 10 0 0 1 10 10 v26 h-653 z" fill="#181825"/>
+<line x1="0" y1="36" x2="653" y2="36" stroke="#313244"/>
+<circle cx="22" cy="18" r="6" fill="#f38ba8"/>
+<circle cx="42" cy="18" r="6" fill="#f9e2af"/>
+<circle cx="62" cy="18" r="6" fill="#a6e3a1"/>
+<text x="82" y="23" fill="#a6adc8" font-size="13" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">04-3 시스템 모니터 — 기본 설정 실행</text>
+<g font-family="'JetBrains Mono', Consolas, 'Noto Sans Mono CJK KR', 'Malgun Gothic', monospace" font-size="14">
+<text x="20" y="66" fill="#a6e3a1" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs">$ python3 monitor/monitor.py --no-log</text>
+<text x="20" y="87" fill="#89b4fa" xml:space="preserve" textLength="436.8" lengthAdjust="spacingAndGlyphs">=== 시스템 상태 점검 (2026-12-21T12:49:33+00:00) ===</text>
+<text x="20" y="108" fill="#cdd6f4" xml:space="preserve" textLength="168.0" lengthAdjust="spacingAndGlyphs">호스트: htch-runtime</text>
+<text x="20" y="129" fill="#cdd6f4" xml:space="preserve" textLength="344.4" lengthAdjust="spacingAndGlyphs">CPU 사용률: 4.0% (코어 4개, 0.5초 샘플링)</text>
+<text x="20" y="150" fill="#cdd6f4" xml:space="preserve" textLength="487.2" lengthAdjust="spacingAndGlyphs">메모리 사용률: 90.9% (7270.5 / 7997.8 MiB, 가용 727.4 MiB)</text>
+<text x="20" y="171" fill="#cdd6f4" xml:space="preserve" textLength="453.6" lengthAdjust="spacingAndGlyphs">디스크(/) 사용률: 0.8% (0.06 / 7.5 GiB, 여유 7.44 GiB)</text>
+<text x="20" y="192" fill="#cdd6f4" xml:space="preserve" textLength="453.6" lengthAdjust="spacingAndGlyphs">네트워크 소켓: 총 39개 (tcp=39, tcp6=0, udp=0, udp6=0)</text>
+<text x="20" y="213" fill="#cdd6f4" xml:space="preserve" textLength="302.4" lengthAdjust="spacingAndGlyphs">  TCP 상태별: LISTEN=1, TIME_WAIT=38</text>
+<text x="20" y="234" fill="#cdd6f4" xml:space="preserve" textLength="268.8" lengthAdjust="spacingAndGlyphs">상위 프로세스 (메모리 RSS 기준):</text>
+<text x="20" y="255" fill="#cdd6f4" xml:space="preserve" textLength="571.2" lengthAdjust="spacingAndGlyphs">  1. PID 706 hatch - RSS 346.2 MiB, CPU 12.0%, 누적 CPU 시간 26.63초</text>
+<text x="20" y="276" fill="#cdd6f4" xml:space="preserve" textLength="571.2" lengthAdjust="spacingAndGlyphs">  2. PID 2999 python3 - RSS 23.0 MiB, CPU 0.0%, 누적 CPU 시간 0.12초</text>
+<text x="20" y="297" fill="#cdd6f4" xml:space="preserve" textLength="571.2" lengthAdjust="spacingAndGlyphs">  3. PID 4142 python3 - RSS 20.7 MiB, CPU 0.0%, 누적 CPU 시간 0.08초</text>
+<text x="20" y="318" fill="#cdd6f4" xml:space="preserve" textLength="571.2" lengthAdjust="spacingAndGlyphs">  4. PID 4146 python3 - RSS 14.3 MiB, CPU 2.0%, 누적 CPU 시간 0.05초</text>
+<text x="20" y="339" fill="#cdd6f4" xml:space="preserve" textLength="613.2" lengthAdjust="spacingAndGlyphs">  5. PID 4148 python3 - RSS 11.4 MiB, CPU 측정 불가, 누적 CPU 시간 0.03초</text>
+<text x="20" y="360" fill="#cdd6f4" xml:space="preserve" textLength="310.8" lengthAdjust="spacingAndGlyphs">업타임: 0일 0시간 15분 46초 (946.2초)</text>
+<text x="20" y="381" fill="#cdd6f4" xml:space="preserve" textLength="42.0" lengthAdjust="spacingAndGlyphs">경고:</text>
+<text x="20" y="402" fill="#f38ba8" xml:space="preserve" textLength="445.2" lengthAdjust="spacingAndGlyphs">  [경고] 메모리 사용률 90.9%가 임계값 85% 이상입니다.</text>
+<text x="20" y="423" fill="#f38ba8" xml:space="preserve" textLength="109.2" lengthAdjust="spacingAndGlyphs">상태: warning</text>
+</g>
+</svg>

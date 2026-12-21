@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="682" height="508" viewBox="0 0 682 508" role="img">
+<title>미션 6-1 · CLI 목록/검색/대출/통계</title>
+<rect width="682" height="508" rx="10" fill="#1e1e2e"/>
+<path d="M0 38 V10 Q0 0 10 0 H672 Q682 0 682 10 V38 Z" fill="#181825"/>
+<circle cx="22" cy="19" r="6" fill="#f38ba8"/>
+<circle cx="44" cy="19" r="6" fill="#f9e2af"/>
+<circle cx="66" cy="19" r="6" fill="#a6e3a1"/>
+<text x="341" y="24" text-anchor="middle" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="13" fill="#a6adc8">미션 6-1 · CLI 목록/검색/대출/통계</text>
+<text x="18" y="66" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#a6e3a1">$ python3 -m digital_drawer.app --db drawer.db init</text>
+<text x="18" y="86" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">초기화 완료: drawer.db</text>
+<text x="18" y="106" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#a6e3a1">$ python3 -m digital_drawer.app --db drawer.db list-books</text>
+<text x="18" y="126" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">5 | 1984 | 조지 오웰 | 소설 | 4 | 5</text>
+<text x="18" y="146" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">4 | 노르웨이의 숲 | 무라카미 하루키 | 소설 | 3 | 4</text>
+<text x="18" y="166" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">10 | 노인과 바다 | 어니스트 헤밍웨이 | 소설 | 2 | 3</text>
+<text x="18" y="186" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">9 | 데미안 | 헤르만 헤세 | 고전 | 2 | 3</text>
+<text x="18" y="206" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">6 | 동물농장 | 조지 오웰 | 소설 | 3 | 3</text>
+<text x="18" y="226" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">11 | 변신 | 프란츠 카프카 | 소설 | 2 | 2</text>
+<text x="18" y="246" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">3 | 살인자의 기억법 | 김영하 | 소설 | 2 | 2</text>
+<text x="18" y="266" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">2 | 소년이 온다 | 한강 | 소설 | 2 | 2</text>
+<text x="18" y="286" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">8 | 어린 왕자 | 앙투안 드 생텍쥐페리 | 동화 | 5 | 6</text>
+<text x="18" y="306" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">7 | 오만과 편견 | 제인 오스틴 | 고전 | 2 | 2</text>
+<text x="18" y="326" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">12 | 우리들의 일그러진 영웅 | 이문열 | 소설 | 2 | 2</text>
+<text x="18" y="346" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">1 | 채식주의자 | 한강 | 소설 | 2 | 3</text>
+<text x="18" y="366" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#a6e3a1">$ python3 -m digital_drawer.app --db drawer.db search 한강</text>
+<text x="18" y="386" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">2 | 소년이 온다 | 한강 | 2</text>
+<text x="18" y="406" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">1 | 채식주의자 | 한강 | 2</text>
+<text x="18" y="426" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#a6e3a1">$ python3 -m digital_drawer.app --db drawer.db loan --book-id 1 --member-id 2</text>
+<text x="18" y="446" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">대출 완료 loan_id=13</text>
+<text x="18" y="466" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#a6e3a1">$ python3 -m digital_drawer.app --db drawer.db stats</text>
+<text x="18" y="486" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">{'books': 12, 'members': 10, 'open_loans': 5}</text>
+</svg>

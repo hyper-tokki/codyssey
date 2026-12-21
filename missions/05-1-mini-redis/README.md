@@ -66,6 +66,12 @@ python -m mini_redis.server repl
 값에 공백이 있으면 큰따옴표로 감쌉니다: `SET greeting "hello world"`.
 타입이 맞지 않는 명령은 `(error) WRONGTYPE ...`로 응답합니다.
 
+## 스크린샷
+
+REPL을 실제 구동해 SET/GET/TTL, 리스트, 해시, INFO 명령을 실행한 출력입니다.
+
+![REPL 명령 실행](screenshots/commands.svg)
+
 ## 동작 방식
 
 - **TTL 만료**: 조회 시 검사(lazy)와 서버의 1초 주기 정리(active)를

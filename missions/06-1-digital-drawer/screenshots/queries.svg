@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1027" height="748" viewBox="0 0 1027 748" role="img">
+<title>미션 6-1 · 주요 쿼리 실행 결과 (Q1·Q3·Q4·Q8)</title>
+<rect width="1027" height="748" rx="10" fill="#1e1e2e"/>
+<path d="M0 38 V10 Q0 0 10 0 H1017 Q1027 0 1027 10 V38 Z" fill="#181825"/>
+<circle cx="22" cy="19" r="6" fill="#f38ba8"/>
+<circle cx="44" cy="19" r="6" fill="#f9e2af"/>
+<circle cx="66" cy="19" r="6" fill="#a6e3a1"/>
+<text x="513" y="24" text-anchor="middle" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="13" fill="#a6adc8">미션 6-1 · 주요 쿼리 실행 결과 (Q1·Q3·Q4·Q8)</text>
+<text x="18" y="66" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#a6e3a1">$ python3 -m digital_drawer.app --db drawer.db init</text>
+<text x="18" y="86" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">초기화 완료: drawer.db</text>
+<text x="18" y="106" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#a6e3a1">$ sqlite3 -header -column drawer.db "SELECT id, title, genre, available_copies FROM books WHERE available_copies &gt; 0</text>
+<text x="18" y="126" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#a6e3a1">  ORDER BY title LIMIT 5;"</text>
+<text x="18" y="146" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">id  title    genre  available_copies</text>
+<text x="18" y="166" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">--  -------  -----  ----------------</text>
+<text x="18" y="186" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">5   1984     소설     4               </text>
+<text x="18" y="206" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">4   노르웨이의 숲  소설     3               </text>
+<text x="18" y="226" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">10  노인과 바다   소설     2               </text>
+<text x="18" y="246" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">9   데미안      고전     2               </text>
+<text x="18" y="266" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">6   동물농장     소설     3               </text>
+<text x="18" y="286" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#a6e3a1">$ sqlite3 -header -column drawer.db "SELECT b.title, m.name AS member, l.loan_date, l.due_date FROM loans l JOIN books</text>
+<text x="18" y="306" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#a6e3a1">  b ON b.id = l.book_id JOIN members m ON m.id = l.member_id WHERE l.returned_at IS NULL ORDER BY l.due_date;"</text>
+<text x="18" y="326" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">title    member  loan_date   due_date  </text>
+<text x="18" y="346" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">-------  ------  ----------  ----------</text>
+<text x="18" y="366" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">노르웨이의 숲  박준호     2026-11-05  2026-11-19</text>
+<text x="18" y="386" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">데미안      윤아름     2026-11-12  2026-11-26</text>
+<text x="18" y="406" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">채식주의자    배수지     2026-12-01  2026-12-15</text>
+<text x="18" y="426" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">노인과 바다   이서연     2026-12-08  2026-12-22</text>
+<text x="18" y="446" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#a6e3a1">$ sqlite3 -header -column drawer.db "SELECT genre, COUNT(*) AS title_count, SUM(total_copies) AS copies FROM books</text>
+<text x="18" y="466" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#a6e3a1">  GROUP BY genre ORDER BY title_count DESC;"</text>
+<text x="18" y="486" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">genre  title_count  copies</text>
+<text x="18" y="506" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">-----  -----------  ------</text>
+<text x="18" y="526" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">소설     9            26    </text>
+<text x="18" y="546" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">고전     2            5     </text>
+<text x="18" y="566" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">동화     1            6     </text>
+<text x="18" y="586" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#a6e3a1">$ sqlite3 -header -column drawer.db "SELECT b.title FROM books b JOIN book_tags bt ON bt.book_id = b.id JOIN tags t ON</text>
+<text x="18" y="606" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#a6e3a1">  t.id = bt.tag_id WHERE t.name = '한국문학' ORDER BY b.title;"</text>
+<text x="18" y="626" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">title       </text>
+<text x="18" y="646" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">------------</text>
+<text x="18" y="666" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">살인자의 기억법    </text>
+<text x="18" y="686" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">소년이 온다      </text>
+<text x="18" y="706" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">우리들의 일그러진 영웅</text>
+<text x="18" y="726" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">채식주의자       </text>
+</svg>

@@ -141,15 +141,11 @@ python3 -m unittest discover -s tests -v
 
 ## 스크린샷
 
-제출용 캡처를 아래 위치에 추가할 예정입니다.
+샘플 데이터로 실제 실행한 터미널 출력입니다.
 
-- [ ] 메뉴 화면
-- [ ] 월별 요약 화면
+![메뉴 화면](screenshots/menu.svg)
 
-<!-- 스크린샷을 images/ 폴더에 넣고 아래처럼 연결하세요.
-![메뉴 화면](images/menu.png)
-![월별 요약 화면](images/monthly-summary.png)
--->
+![월별 요약 화면](screenshots/monthly-summary.svg)
 
 ## 보너스 구현
 

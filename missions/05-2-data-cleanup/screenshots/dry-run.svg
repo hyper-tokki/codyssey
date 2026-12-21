@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="993" height="508" viewBox="0 0 993 508" role="img">
+<title>미션 5-2 · 샘플 생성 + dry-run</title>
+<rect width="993" height="508" rx="10" fill="#1e1e2e"/>
+<path d="M0 38 V10 Q0 0 10 0 H983 Q993 0 993 10 V38 Z" fill="#181825"/>
+<circle cx="22" cy="19" r="6" fill="#f38ba8"/>
+<circle cx="44" cy="19" r="6" fill="#f9e2af"/>
+<circle cx="66" cy="19" r="6" fill="#a6e3a1"/>
+<text x="496" y="24" text-anchor="middle" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="13" fill="#a6adc8">미션 5-2 · 샘플 생성 + dry-run</text>
+<text x="18" y="66" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#a6e3a1">$ python3 make_samples.py --output sample_data</text>
+<text x="18" y="86" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">샘플 생성 위치: sample_data</text>
+<text x="18" y="106" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">  - old_report.txt (파일, 수정 2026-09-22)</text>
+<text x="18" y="126" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">  - old_logs/app.log (파일, 수정 2026-10-22)</text>
+<text x="18" y="146" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">  - data/old_data.csv (파일, 수정 2026-11-06)</text>
+<text x="18" y="166" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">  - recent.txt (파일, 수정 2026-12-20)</text>
+<text x="18" y="186" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">  - today.txt (파일, 수정 2026-12-21)</text>
+<text x="18" y="206" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">  - .hidden_old.txt (파일, 수정 2026-09-22)</text>
+<text x="18" y="226" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">  - link_to_old_report.txt (심볼릭 링크, 수정 2026-12-21)</text>
+<text x="18" y="246" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">보관 기간 30일 기준 예상 대상: old_report.txt, old_logs/app.log, data/old_data.csv (숨김 파일과 심볼릭 링크는 기본</text>
+<text x="18" y="266" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">    제외)</text>
+<text x="18" y="286" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#a6e3a1">$ python3 data_cleanup/cleanup.py</text>
+<text x="18" y="306" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">대상 디렉터리: /home/hatch/workspace/codyssey/missions/05-2-data-cleanup/sample_data</text>
+<text x="18" y="326" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">보관 기간: 30일 (mtime 기준 초과 파일만 대상)</text>
+<text x="18" y="346" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">처리 방식: archive</text>
+<text x="18" y="366" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">실행 모드: dry-run (실제 삭제/이동 없음)</text>
+<text x="18" y="386" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">대상 파일: 3개, 총 31.2 KiB</text>
+<text x="18" y="406" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">  - data/old_data.csv (9.7 KiB, 수정 2026-11-06 12:49:12)</text>
+<text x="18" y="426" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">  - old_logs/app.log (15.6 KiB, 수정 2026-10-22 12:49:12)</text>
+<text x="18" y="446" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">  - old_report.txt (5.9 KiB, 수정 2026-09-22 12:49:12)</text>
+<text x="18" y="466" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">dry-run이라 아무것도 처리하지 않았습니다. 실제로 처리하려면 --execute 옵션을 붙이세요.</text>
+<text x="18" y="486" xml:space="preserve" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','Nanum Gothic Coding',monospace" font-size="14" fill="#cdd6f4">로그 파일: /home/hatch/workspace/codyssey/missions/05-2-data-cleanup/data_cleanup/logs/cleanup_20261221_124912.log</text>
+</svg>

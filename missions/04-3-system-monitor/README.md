@@ -96,6 +96,18 @@ systemctl --user list-timers system-monitor.timer   # 다음 실행 시각 확�
 임계값 초과 시 서비스가 `failed`가 되므로
 `journalctl --user -u system-monitor.service`로 경고 이력을 볼 수 있습니다.
 
+## 스크린샷
+
+실제 실행한 터미널 출력입니다. 이 환경은 메모리 사용률이 실제로 기본
+임계값(85%)을 넘어, 기본 설정 실행에서도 메모리 경고가 표시됩니다.
+
+![기본 설정 실행](screenshots/monitor.svg)
+
+낮은 임계값 설정(`examples/config.low-threshold.json`, 임계값 0%)으로
+실행하면 CPU·메모리·디스크 모두 경고가 발생합니다.
+
+![낮은 임계값 경고](screenshots/warning.svg)
+
 ## 수집 항목
 
 | 항목 | 출처 | 비고 |

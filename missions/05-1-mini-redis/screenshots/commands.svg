@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="824" viewBox="0 0 560 824" role="img" aria-label="05-1 mini-Redis — REPL 명령 실행">
+<title>05-1 mini-Redis — REPL 명령 실행</title>
+<rect width="560" height="824" rx="10" fill="#1e1e2e" stroke="#313244" stroke-width="1"/>
+<path d="M0 10 a10 10 0 0 1 10 -10 h540 a10 10 0 0 1 10 10 v26 h-560 z" fill="#181825"/>
+<line x1="0" y1="36" x2="560" y2="36" stroke="#313244"/>
+<circle cx="22" cy="18" r="6" fill="#f38ba8"/>
+<circle cx="42" cy="18" r="6" fill="#f9e2af"/>
+<circle cx="62" cy="18" r="6" fill="#a6e3a1"/>
+<text x="82" y="23" fill="#a6adc8" font-size="13" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">05-1 mini-Redis — REPL 명령 실행</text>
+<g font-family="'JetBrains Mono', Consolas, 'Noto Sans Mono CJK KR', 'Malgun Gothic', monospace" font-size="14">
+<text x="20" y="66" fill="#a6e3a1" xml:space="preserve" textLength="294.0" lengthAdjust="spacingAndGlyphs">$ python3 -m mini_redis.server repl</text>
+<text x="20" y="87" fill="#cdd6f4" xml:space="preserve" textLength="319.2" lengthAdjust="spacingAndGlyphs">mini-redis CLI. 종료: QUIT 또는 Ctrl+D</text>
+<text x="20" y="108" fill="#cdd6f4" xml:space="preserve" textLength="134.4" lengthAdjust="spacingAndGlyphs"><tspan fill="#cba6f7">mini-redis&gt; </tspan>PING</text>
+<text x="20" y="129" fill="#cdd6f4" xml:space="preserve" textLength="33.6" lengthAdjust="spacingAndGlyphs">PONG</text>
+<text x="20" y="150" fill="#cdd6f4" xml:space="preserve" textLength="319.2" lengthAdjust="spacingAndGlyphs"><tspan fill="#cba6f7">mini-redis&gt; </tspan>SET greeting "hello world"</text>
+<text x="20" y="171" fill="#cdd6f4" xml:space="preserve" textLength="16.8" lengthAdjust="spacingAndGlyphs">OK</text>
+<text x="20" y="192" fill="#cdd6f4" xml:space="preserve" textLength="201.6" lengthAdjust="spacingAndGlyphs"><tspan fill="#cba6f7">mini-redis&gt; </tspan>GET greeting</text>
+<text x="20" y="213" fill="#cdd6f4" xml:space="preserve" textLength="109.2" lengthAdjust="spacingAndGlyphs">"hello world"</text>
+<text x="20" y="234" fill="#cdd6f4" xml:space="preserve" textLength="302.4" lengthAdjust="spacingAndGlyphs"><tspan fill="#cba6f7">mini-redis&gt; </tspan>SET session abc123 EX 60</text>
+<text x="20" y="255" fill="#cdd6f4" xml:space="preserve" textLength="16.8" lengthAdjust="spacingAndGlyphs">OK</text>
+<text x="20" y="276" fill="#cdd6f4" xml:space="preserve" textLength="193.2" lengthAdjust="spacingAndGlyphs"><tspan fill="#cba6f7">mini-redis&gt; </tspan>TTL session</text>
+<text x="20" y="297" fill="#cdd6f4" xml:space="preserve" textLength="100.8" lengthAdjust="spacingAndGlyphs">(integer) 59</text>
+<text x="20" y="318" fill="#cdd6f4" xml:space="preserve" textLength="268.8" lengthAdjust="spacingAndGlyphs"><tspan fill="#cba6f7">mini-redis&gt; </tspan>LPUSH jobs job1 job2</text>
+<text x="20" y="339" fill="#cdd6f4" xml:space="preserve" textLength="92.4" lengthAdjust="spacingAndGlyphs">(integer) 2</text>
+<text x="20" y="360" fill="#cdd6f4" xml:space="preserve" textLength="235.2" lengthAdjust="spacingAndGlyphs"><tspan fill="#cba6f7">mini-redis&gt; </tspan>LRANGE jobs 0 -1</text>
+<text x="20" y="381" fill="#cdd6f4" xml:space="preserve" textLength="75.6" lengthAdjust="spacingAndGlyphs">1) "job2"</text>
+<text x="20" y="402" fill="#cdd6f4" xml:space="preserve" textLength="75.6" lengthAdjust="spacingAndGlyphs">2) "job1"</text>
+<text x="20" y="423" fill="#cdd6f4" xml:space="preserve" textLength="436.8" lengthAdjust="spacingAndGlyphs"><tspan fill="#cba6f7">mini-redis&gt; </tspan>HSET user:1 name hypertokki role learner</text>
+<text x="20" y="444" fill="#cdd6f4" xml:space="preserve" textLength="92.4" lengthAdjust="spacingAndGlyphs">(integer) 2</text>
+<text x="20" y="465" fill="#cdd6f4" xml:space="preserve" textLength="218.4" lengthAdjust="spacingAndGlyphs"><tspan fill="#cba6f7">mini-redis&gt; </tspan>HGETALL user:1</text>
+<text x="20" y="486" fill="#cdd6f4" xml:space="preserve" textLength="75.6" lengthAdjust="spacingAndGlyphs">1) "name"</text>
+<text x="20" y="507" fill="#cdd6f4" xml:space="preserve" textLength="126.0" lengthAdjust="spacingAndGlyphs">   "hypertokki"</text>
+<text x="20" y="528" fill="#cdd6f4" xml:space="preserve" textLength="75.6" lengthAdjust="spacingAndGlyphs">2) "role"</text>
+<text x="20" y="549" fill="#cdd6f4" xml:space="preserve" textLength="100.8" lengthAdjust="spacingAndGlyphs">   "learner"</text>
+<text x="20" y="570" fill="#cdd6f4" xml:space="preserve" textLength="134.4" lengthAdjust="spacingAndGlyphs"><tspan fill="#cba6f7">mini-redis&gt; </tspan>INFO</text>
+<text x="20" y="591" fill="#89b4fa" xml:space="preserve" textLength="58.8" lengthAdjust="spacingAndGlyphs"># Stats</text>
+<text x="20" y="612" fill="#cdd6f4" xml:space="preserve" textLength="50.4" lengthAdjust="spacingAndGlyphs">keys:4</text>
+<text x="20" y="633" fill="#cdd6f4" xml:space="preserve" textLength="117.6" lengthAdjust="spacingAndGlyphs">max_items:1000</text>
+<text x="20" y="654" fill="#cdd6f4" xml:space="preserve" textLength="50.4" lengthAdjust="spacingAndGlyphs">hits:1</text>
+<text x="20" y="675" fill="#cdd6f4" xml:space="preserve" textLength="67.2" lengthAdjust="spacingAndGlyphs">misses:0</text>
+<text x="20" y="696" fill="#cdd6f4" xml:space="preserve" textLength="50.4" lengthAdjust="spacingAndGlyphs">sets:2</text>
+<text x="20" y="717" fill="#cdd6f4" xml:space="preserve" textLength="92.4" lengthAdjust="spacingAndGlyphs">evictions:0</text>
+<text x="20" y="738" fill="#cdd6f4" xml:space="preserve" textLength="109.2" lengthAdjust="spacingAndGlyphs">expirations:0</text>
+<text x="20" y="759" fill="#cdd6f4" xml:space="preserve" textLength="92.4" lengthAdjust="spacingAndGlyphs">commands:10</text>
+<text x="20" y="780" fill="#cdd6f4" xml:space="preserve" textLength="134.4" lengthAdjust="spacingAndGlyphs"><tspan fill="#cba6f7">mini-redis&gt; </tspan>QUIT</text>
+<text x="20" y="801" fill="#cdd6f4" xml:space="preserve" textLength="16.8" lengthAdjust="spacingAndGlyphs">OK</text>
+</g>
+</svg>

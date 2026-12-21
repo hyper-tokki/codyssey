@@ -118,6 +118,13 @@ feat: README.md 외 1개 파일 변경
 아직 검증하지 않음
 ```
 
+## 스크린샷
+
+임시 git 저장소에서 `--dry-run`을 실제 실행한 출력입니다
+(프롬프트 미리보기와 diff는 핵심 부분만 남기고 생략 표시했습니다).
+
+![dry-run 실행](screenshots/dry-run.svg)
+
 ## 프롬프트 설계 의도
 
 프롬프트는 `ai_commit_helper/prompt.py`에 분리해 두었습니다.

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="467" viewBox="0 0 560 467" role="img" aria-label="02-1 용돈 기입장 — 메뉴 화면">
+<title>02-1 용돈 기입장 — 메뉴 화면</title>
+<rect width="560" height="467" rx="10" fill="#1e1e2e" stroke="#313244" stroke-width="1"/>
+<path d="M0 10 a10 10 0 0 1 10 -10 h540 a10 10 0 0 1 10 10 v26 h-560 z" fill="#181825"/>
+<line x1="0" y1="36" x2="560" y2="36" stroke="#313244"/>
+<circle cx="22" cy="18" r="6" fill="#f38ba8"/>
+<circle cx="42" cy="18" r="6" fill="#f9e2af"/>
+<circle cx="62" cy="18" r="6" fill="#a6e3a1"/>
+<text x="82" y="23" fill="#a6adc8" font-size="13" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">02-1 용돈 기입장 — 메뉴 화면</text>
+<g font-family="'JetBrains Mono', Consolas, 'Noto Sans Mono CJK KR', 'Malgun Gothic', monospace" font-size="14">
+<text x="20" y="66" fill="#a6e3a1" xml:space="preserve" textLength="235.2" lengthAdjust="spacingAndGlyphs">$ python3 -m budget_app.main</text>
+<text x="20" y="87" fill="#cdd6f4" xml:space="preserve" textLength="294.0" lengthAdjust="spacingAndGlyphs">용돈 기입장에 오신 것을 환영합니다!</text>
+<text x="20" y="129" fill="#89b4fa" xml:space="preserve" textLength="336.0" lengthAdjust="spacingAndGlyphs">========================================</text>
+<text x="20" y="150" fill="#cdd6f4" xml:space="preserve" textLength="243.6" lengthAdjust="spacingAndGlyphs">        💰 나만의 용돈 기입장</text>
+<text x="20" y="171" fill="#89b4fa" xml:space="preserve" textLength="336.0" lengthAdjust="spacingAndGlyphs">========================================</text>
+<text x="20" y="192" fill="#cdd6f4" xml:space="preserve" textLength="117.6" lengthAdjust="spacingAndGlyphs">  1. 거래 추가</text>
+<text x="20" y="213" fill="#cdd6f4" xml:space="preserve" textLength="117.6" lengthAdjust="spacingAndGlyphs">  2. 거래 목록</text>
+<text x="20" y="234" fill="#cdd6f4" xml:space="preserve" textLength="117.6" lengthAdjust="spacingAndGlyphs">  3. 거래 검색</text>
+<text x="20" y="255" fill="#cdd6f4" xml:space="preserve" textLength="117.6" lengthAdjust="spacingAndGlyphs">  4. 거래 수정</text>
+<text x="20" y="276" fill="#cdd6f4" xml:space="preserve" textLength="117.6" lengthAdjust="spacingAndGlyphs">  5. 거래 삭제</text>
+<text x="20" y="297" fill="#cdd6f4" xml:space="preserve" textLength="117.6" lengthAdjust="spacingAndGlyphs">  6. 월별 요약</text>
+<text x="20" y="318" fill="#cdd6f4" xml:space="preserve" textLength="151.2" lengthAdjust="spacingAndGlyphs">  7. 카테고리 관리</text>
+<text x="20" y="339" fill="#cdd6f4" xml:space="preserve" textLength="117.6" lengthAdjust="spacingAndGlyphs">  8. 예산 관리</text>
+<text x="20" y="360" fill="#cdd6f4" xml:space="preserve" textLength="260.4" lengthAdjust="spacingAndGlyphs">  9. 백업 / 복원 / CSV 내보내기</text>
+<text x="20" y="381" fill="#cdd6f4" xml:space="preserve" textLength="75.6" lengthAdjust="spacingAndGlyphs">  0. 종료</text>
+<text x="20" y="402" fill="#89b4fa" xml:space="preserve" textLength="336.0" lengthAdjust="spacingAndGlyphs">========================================</text>
+<text x="20" y="423" fill="#cdd6f4" xml:space="preserve" textLength="218.4" lengthAdjust="spacingAndGlyphs">메뉴를 선택하세요 (0~9): 0</text>
+<text x="20" y="444" fill="#cdd6f4" xml:space="preserve" textLength="336.0" lengthAdjust="spacingAndGlyphs">프로그램을 종료합니다. 안녕히 가세요! 👋</text>
+</g>
+</svg>

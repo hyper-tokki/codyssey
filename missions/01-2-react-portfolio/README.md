@@ -119,19 +119,13 @@ npm run preview # 빌드 결과 미리보기
 
 ## 스크린샷
 
-제출용 스크린샷 자리입니다. 배포 후 캡처해 아래에 연결하세요.
+배포 사이트를 캡처했습니다. (GitHub API 프로젝트 카드 로딩 확인 후 캡처)
 
-- [ ] 홈 화면 (데스크톱)
-- [ ] 프로젝트 목록 + 언어 필터
-- [ ] 모바일 화면 (햄버거 메뉴)
-- [ ] 다크 모드 화면
+![홈 화면 (데스크톱)](screenshots/desktop.svg)
 
-<!-- 스크린샷 파일을 넣고 아래처럼 연결하세요.
-![홈 화면](screenshots/home.png)
-![프로젝트 목록](screenshots/projects.png)
-![모바일 화면](screenshots/mobile.png)
-![다크 모드](screenshots/dark-mode.png)
--->
+![모바일 화면](screenshots/mobile.svg)
+
+![다크 모드 화면](screenshots/dark-mode.svg)
 
 ## 테스트 방법
 

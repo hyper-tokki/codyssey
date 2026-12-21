@@ -108,3 +108,10 @@ python3 -m unittest discover -s tests -v
 디바운스 묶음, 이력 저장/조회 필터, 시스템 폴더 거부 등 13개 테스트가
 임시 디렉터리에서 감시 루프 없이 실행됩니다.
 실제 감시 시나리오 실행 결과는 [docs/test-result.md](docs/test-result.md) 참고.
+
+## 스크린샷
+
+파일 생성 → 수정 → 이름변경 → 삭제 시나리오를 감시한 뒤 이력을 조회한 화면
+(created / modified / renamed / deleted 4건, 해시 포함):
+
+![이력 조회 화면](screenshots/history.svg)

@@ -67,5 +67,11 @@ python3 scripts/backup_restore.py backup drawer.db drawer-backup.db
 
 ## 스크린샷
 
-- [ ] CLI 실행 화면
-- [ ] 쿼리 실행 결과 화면
+CLI 실행 화면 (초기화, 도서 목록, 검색, 대출, 통계):
+
+![CLI 실행 화면](screenshots/app.svg)
+
+쿼리 실행 결과 화면 (Q1 대출 가능 도서, Q3 미반납 대출, Q4 장르별 집계,
+Q8 '한국문학' 태그):
+
+![쿼리 실행 결과 화면](screenshots/queries.svg)

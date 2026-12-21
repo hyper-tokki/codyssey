@@ -119,6 +119,8 @@ python3 -m unittest discover -s tests -v
 
 ## 스크린샷
 
-- [ ] 게시글 목록 화면
-- [ ] 게시글 상세 + 댓글 화면
-- [ ] 글쓰기/수정 화면
+로컬 서버에 샘플 글을 작성해 캡처했습니다.
+
+![게시글 목록 화면](screenshots/list.svg)
+
+![게시글 상세 + 댓글 화면](screenshots/detail.svg)
