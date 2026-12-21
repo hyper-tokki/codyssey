@@ -1,0 +1,6 @@
+# 매일 02:30 문서 백업 (경로는 실제 서버 환경에 맞게 수정)
+# crontab -e 로 등록한다. 백업 폴더는 문서 폴더와 다른 디스크/서버 권장.
+30 2 * * * /srv/documents-tools/backup.sh /srv/documents /srv/backups/documents >> /var/log/document-backup.log 2>&1
+
+# 30일 지난 백업 정리 예시(먼저 dry-run으로 목록 확인)
+# 45 2 * * * find /srv/backups/documents -name 'documents-*.tar.gz' -mtime +30 -delete
