@@ -1,5 +1,9 @@
 # 미션 4-1 — AI로 나만의 동화책 만들기
 
+> **상태:** ✅ 완료 · 동화책 PDF 10페이지
+>
+> [← 저장소 메인으로](../../README.md)
+
 ## 동화책 소개
 
 **하이퍼토끼와 잃어버린 별빛** (글·그림: hypertokki)
@@ -65,3 +69,10 @@ python3 build_pdf.py
 - [ ] 표지 화면
 - [ ] 본문 페이지 화면
 - [ ] PDF 뷰어에서 열린 모습
+
+## 테스트 방법
+
+```bash
+python3 build_pdf.py   # storybook.pdf 재생성
+pdfinfo storybook.pdf  # 10페이지, 제목/저자 메타데이터 확인
+```

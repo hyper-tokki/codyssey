@@ -1,5 +1,9 @@
 # 미션 3-2 · 내 웹사이트를 인터넷에 공개하고, 사람들이 접속하는지 확인하기
 
+> **상태:** ✅ 공개 점검 완료 · Analytics/UptimeRobot/Search Console 계정 필요
+>
+> [← 저장소 메인으로](../../README.md)
+
 미션 1-1에서 만든 포트폴리오 웹사이트를 인터넷에 공개하고, 접속이 잘 되는지,
 검색·공유 설정은 되어 있는지, 사람들이 방문하는지 확인할 준비를 정리한 문서입니다.
 
@@ -130,3 +134,10 @@ favicon.svg 828B — 전부 합쳐 약 50KB로 가벼운 편입니다.
 주의: 아이디/저장소 이름을 바꾸면 공개 URL 자체가 바뀝니다.
 실제로 2026-12-21에 아이디를 `masan-goguma`에서 `hyper-tokki`로 바꿨을 때
 배포 URL도 함께 바뀌었고, 코드 안의 링크를 전부 수정해야 했습니다.
+
+## 실행/확인 방법
+
+실행할 코드는 없고, 배포된 사이트를 직접 열어 확인합니다.
+
+- 공개 URL: https://hyper-tokki.github.io/codyssey/
+- 점검 결과: [docs/launch-checklist.md](docs/launch-checklist.md)

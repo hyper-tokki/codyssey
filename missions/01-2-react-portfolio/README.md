@@ -1,5 +1,9 @@
 # 미션 1-2 · 버튼 누르면 화면이 스르륵 바뀌는 요즘 웹사이트 만들기
 
+> **상태:** ✅ 완료 · GitHub Pages 배포됨
+>
+> [← 저장소 메인으로](../../README.md)
+
 코디세이 경남 AI/SW 도구학습 미션 1-2 결과물입니다.
 미션 1-1에서 순수 HTML/CSS/JavaScript로 만든 포트폴리오를 **React + Vite SPA**로
 다시 구현했습니다. 표시 이름은 **hypertokki**, 태그라인은 "저를 찾아보세요"입니다.
@@ -128,3 +132,13 @@ npm run preview # 빌드 결과 미리보기
 ![모바일 화면](screenshots/mobile.png)
 ![다크 모드](screenshots/dark-mode.png)
 -->
+
+## 테스트 방법
+
+별도 테스트 스위트는 없고, 빌드 성공과 배포 확인으로 검증합니다.
+
+```bash
+npm install
+npm run build   # 빌드 성공 확인
+npm run dev     # 로컬에서 라우팅/다크 모드/프로젝트 카드 확인
+```

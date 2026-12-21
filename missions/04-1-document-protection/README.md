@@ -1,4 +1,8 @@
-# 아무나 내 문서를 삭제하지 못하게 하기
+# 미션 4-1 변형 · 아무나 내 문서를 삭제하지 못하게 하기
+
+> **상태:** ✅ 완료 · 실제 그룹 생성은 sudo 환경 필요
+>
+> [← 저장소 메인으로](../../README.md)
 
 문서 보관 폴더를 역할(editors/viewers)별로 나누고, sticky bit·읽기 전용
 폴더·휴지통으로 실수나 타인의 삭제를 막는 권한 설계 미션이다.
@@ -136,3 +140,9 @@ find /usr/bin /bin /etc -type f -perm 0777 -printf '%m %u:%g %p\n'
 | `docs/learning-notes.md` | rwx, sticky bit, setuid/setgid, ACL 정리 |
 | `examples/backup.cron` | 자동 백업 cron 예시 |
 | `storage/` | 폴더 구조 뼈대 (실제 권한은 setup.sh가 적용) |
+
+## 테스트 방법
+
+```bash
+bash verify.sh   # 임시 디렉터리에서 권한 거부/허용 동작 검증 (시스템 변경 없음)
+```
