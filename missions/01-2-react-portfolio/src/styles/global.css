@@ -1,0 +1,159 @@
+/* 전역 스타일: CSS 변수(라이트/다크), 리셋, 공통 레이아웃
+   컴포넌트별 스타일은 각 *.module.css 에서 관리한다. */
+:root {
+  --bg: #f7f7fc;
+  --surface: #ffffff;
+  --surface-muted: #efeff7;
+  --text: #23213a;
+  --muted: #5d5a78;
+  --border: #e2e1ef;
+  --accent: #6c5ce7;
+  --accent-strong: #5847d6;
+  --accent-soft: #ece9ff;
+  --pink: #ff8fc7;
+  --error: #d64545;
+  --success: #1e9e6a;
+  --header-bg: rgba(247, 247, 252, 0.85);
+  --shadow: 0 10px 30px rgba(35, 33, 58, 0.08);
+  --shadow-hover: 0 18px 40px rgba(35, 33, 58, 0.14);
+  --radius: 16px;
+  --max-width: 1080px;
+}
+
+[data-theme='dark'] {
+  --bg: #14131f;
+  --surface: #1e1c30;
+  --surface-muted: #26233d;
+  --text: #f2f1fa;
+  --muted: #b3b0cc;
+  --border: #35324f;
+  --accent: #9d8fff;
+  --accent-strong: #b3a6ff;
+  --accent-soft: #2c2750;
+  --pink: #ffa8d2;
+  --error: #ff8a8a;
+  --success: #4ade9e;
+  --header-bg: rgba(20, 19, 31, 0.85);
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  --shadow-hover: 0 18px 40px rgba(0, 0, 0, 0.5);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family:
+    'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Malgun Gothic',
+    sans-serif;
+  line-height: 1.6;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+  margin: 0 0 0.5em;
+}
+
+p {
+  margin: 0 0 1em;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.container {
+  width: min(100% - 2rem, var(--max-width));
+  margin-inline: auto;
+}
+
+.section {
+  padding: 4rem 0;
+}
+
+.sectionTitle {
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  margin-bottom: 0.4rem;
+}
+
+.sectionLead {
+  color: var(--muted);
+  margin-bottom: 2rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.7rem 1.4rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.btn:hover {
+  background: var(--accent-strong);
+  text-decoration: none;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+}
+
+.btnGhost {
+  background: transparent;
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.btnGhost:hover {
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding: 5rem 0;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section {
+    padding: 6rem 0;
+  }
+}

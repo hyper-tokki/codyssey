@@ -1,0 +1,1 @@
+{"dependencies":{"react":"^19.1.0","react-dom":"^19.1.0","react-router-dom":"^7.6.0"},"description":"코디세이 미션 1-2: React + Vite SPA 포트폴리오 (hypertokki)","devDependencies":{"@vitejs/plugin-react":"^4.4.1","vite":"^6.3.5"},"name":"01-2-react-portfolio","private":true,"scripts":{"build":"vite build","dev":"vite","preview":"vite preview"},"type":"module","version":"1.0.0"}

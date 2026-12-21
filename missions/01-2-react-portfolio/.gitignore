@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+*.local
+npm-debug.log*
+# dist/는 GitHub Pages 배포를 위해 커밋하므로 제외하지 않는다.

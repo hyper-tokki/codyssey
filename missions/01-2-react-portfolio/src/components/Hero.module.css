@@ -1,0 +1,132 @@
+.hero {
+  padding: 4rem 0 3rem;
+  background:
+    radial-gradient(600px 300px at 85% 0%, var(--accent-soft), transparent 70%),
+    radial-gradient(500px 260px at 0% 100%, var(--accent-soft), transparent 70%);
+}
+
+.inner {
+  display: grid;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.title {
+  font-size: clamp(2rem, 6vw, 3.2rem);
+  margin-top: 1rem;
+}
+
+.name {
+  background: linear-gradient(90deg, var(--accent), var(--pink));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.typing {
+  min-height: 1.8em;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--accent-strong);
+}
+
+.cursor {
+  display: inline-block;
+  width: 2px;
+  height: 1.1em;
+  margin-left: 2px;
+  vertical-align: text-bottom;
+  background: var(--accent);
+  animation: blink 0.9s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.lead {
+  color: var(--muted);
+  max-width: 34rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 1.5rem;
+}
+
+.art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 240px;
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) * 1.5);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.rabbit {
+  font-size: 7rem;
+  animation: float 3.2s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+.chip {
+  position: absolute;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  background: var(--surface-muted);
+  border: 1px solid var(--border);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.chipReact {
+  top: 1rem;
+  left: 1rem;
+}
+
+.chipRouter {
+  top: 1rem;
+  right: 1rem;
+}
+
+.chipHooks {
+  bottom: 1rem;
+  right: 1.4rem;
+}
+
+@media (min-width: 768px) {
+  .hero {
+    padding: 5.5rem 0 4rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .inner {
+    grid-template-columns: 1.2fr 0.8fr;
+  }
+}
