@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" role="img" aria-labelledby="title desc">
+  <title id="title">코딩하는 개발자 일러스트</title>
+  <desc id="desc">노트북 앞에 앉아 코드를 작성하는 개발자와 코드 창, 별과 행성을 표현한 일러스트</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f46e5"/>
+      <stop offset="1" stop-color="#0d9488"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e2438"/>
+      <stop offset="1" stop-color="#141830"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="420" height="420" rx="28" fill="url(#bg)"/>
+
+  <!-- 배경 장식: 별과 궤도 -->
+  <g fill="#ffffff" opacity="0.85">
+    <circle cx="52" cy="58" r="3"/>
+    <circle cx="356" cy="44" r="2.5"/>
+    <circle cx="382" cy="120" r="3.5"/>
+    <circle cx="38" cy="150" r="2"/>
+    <circle cx="322" cy="86" r="2"/>
+    <circle cx="86" cy="102" r="2"/>
+  </g>
+  <ellipse cx="330" cy="78" rx="52" ry="16" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="3" transform="rotate(-18 330 78)"/>
+  <circle cx="330" cy="78" r="17" fill="#fbbf24"/>
+  <circle cx="324" cy="72" r="4" fill="#f59e0b"/>
+
+  <!-- 코드 창 -->
+  <g>
+    <rect x="58" y="92" width="304" height="196" rx="16" fill="url(#screen)"/>
+    <rect x="58" y="92" width="304" height="36" rx="16" fill="#ffffff" opacity="0.08"/>
+    <circle cx="84" cy="110" r="7" fill="#f87171"/>
+    <circle cx="108" cy="110" r="7" fill="#fbbf24"/>
+    <circle cx="132" cy="110" r="7" fill="#34d399"/>
+    <g font-family="monospace" font-size="17" font-weight="bold">
+      <text x="84" y="162" fill="#a5b4fc">&lt;hello</text>
+      <text x="168" y="162" fill="#5eead4">world</text>
+      <text x="232" y="162" fill="#a5b4fc">/&gt;</text>
+      <text x="108" y="196" fill="#f9a8d4">const</text>
+      <text x="168" y="196" fill="#e5e7eb">dream =</text>
+      <text x="252" y="196" fill="#fde68a">"code"</text>
+      <text x="108" y="230" fill="#93c5fd">learn</text>
+      <text x="168" y="230" fill="#e5e7eb">(dream)</text>
+      <text x="252" y="230" fill="#5eead4">.then</text>
+      <text x="84" y="264" fill="#a5b4fc">grow();</text>
+    </g>
+  </g>
+
+  <!-- 개발자 -->
+  <g>
+    <circle cx="210" cy="316" r="30" fill="#fcd9b8"/>
+    <path d="M180 312c0-22 14-34 30-34s30 12 30 34c-8-12-18-16-30-16s-22 4-30 16z" fill="#312e4a"/>
+    <circle cx="199" cy="318" r="3.2" fill="#1c2130"/>
+    <circle cx="221" cy="318" r="3.2" fill="#1c2130"/>
+    <path d="M200 332c6 5 14 5 20 0" fill="none" stroke="#1c2130" stroke-width="3" stroke-linecap="round"/>
+    <path d="M162 420c4-42 24-62 48-62s44 20 48 62z" fill="#f59e0b"/>
+    <path d="M196 360h28l-14 22z" fill="#ffffff" opacity="0.9"/>
+  </g>
+
+  <!-- 노트북 -->
+  <g>
+    <rect x="158" y="372" width="104" height="34" rx="6" fill="#e5e7eb"/>
+    <rect x="168" y="380" width="84" height="6" rx="3" fill="#9ca3af"/>
+    <rect x="168" y="392" width="60" height="6" rx="3" fill="#c4b5fd"/>
+  </g>
+</svg>

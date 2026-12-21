@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="masan-goguma의 개인 포트폴리오 웹사이트 — 코디세이 경남에서 AI/SW 학습을 시작하며 만든 첫 미션">
+  <title>masan-goguma | 포트폴리오</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <!-- 헤더: 로고와 내비게이션, 테마 전환 버튼을 담는 영역 -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="주요 메뉴">
+      <a class="logo" href="#hero" aria-label="masan-goguma 홈으로 이동">
+        <span class="logo-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span>masan-goguma</span>
+      </a>
+
+      <button class="hamburger" id="hamburger" type="button"
+              aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav-menu">
+        <span class="hamburger-line" aria-hidden="true"></span>
+        <span class="hamburger-line" aria-hidden="true"></span>
+        <span class="hamburger-line" aria-hidden="true"></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a class="nav-link" href="#about">소개</a></li>
+        <li><a class="nav-link" href="#skills">기술</a></li>
+        <li><a class="nav-link" href="#projects">프로젝트</a></li>
+        <li><a class="nav-link" href="#contact">연락</a></li>
+        <li>
+          <button class="theme-toggle" id="theme-toggle" type="button"
+                  aria-label="다크 모드로 전환" aria-pressed="false">
+            <span class="theme-icon" id="theme-icon" aria-hidden="true">🌙</span>
+            <span class="theme-label" id="theme-label">다크 모드</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero: 첫 화면에서 누구인지 한눈에 보여주는 영역 -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-text reveal">
+          <p class="hero-eyebrow">코디세이 경남 · AI/SW 도구학습</p>
+          <h1 class="hero-title" id="hero-title">
+            안녕하세요,<br>
+            <span class="hero-name">masan-goguma</span>입니다.
+          </h1>
+          <p class="hero-typing">
+            저는 <span class="typing-text" id="typing-text"></span><span class="typing-cursor" aria-hidden="true">|</span>
+          </p>
+          <p class="hero-description">
+            AI로 달라지는 세계를 탐험하며, 웹의 기초부터 차근차근 쌓아 올리고 있어요.
+            이 페이지는 순수 HTML, CSS, JavaScript만으로 처음부터 만든 첫 번째 미션 결과물입니다.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">프로젝트 보기</a>
+            <a class="btn btn-ghost" href="https://github.com/masan-goguma" target="_blank" rel="noopener noreferrer">GitHub 방문</a>
+          </div>
+        </div>
+        <figure class="hero-figure reveal">
+          <img class="hero-image" src="images/profile.svg" width="420" height="420"
+               alt="노트북 앞에 앉아 코딩하는 개발자를 표현한 일러스트">
+        </figure>
+      </div>
+      <a class="scroll-hint" href="#about" aria-label="소개 섹션으로 스크롤">
+        <span aria-hidden="true">↓</span>
+      </a>
+    </section>
+
+    <!-- About: 자기소개 영역 -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <h2 class="section-title reveal" id="about-title">소개</h2>
+        <p class="section-subtitle reveal">지금 배우고 있는 것과, 앞으로 만들어 가고 싶은 것</p>
+
+        <div class="about-grid">
+          <article class="card about-card reveal">
+            <h3>🌱 학습의 시작</h3>
+            <p>
+              코디세이 경남에서 AI/SW 도구학습 과정을 시작했어요.
+              웹페이지가 어떻게 만들어지는지 원리부터 이해하고 싶어서,
+              프레임워크 없이 HTML, CSS, JavaScript만으로 이 사이트를 직접 만들었습니다.
+            </p>
+          </article>
+
+          <article class="card about-card reveal">
+            <h3>🧭 배우는 방식</h3>
+            <p>
+              미션을 하나씩 수행하면서 결과물을 GitHub 저장소에 차곡차곡 쌓고 있어요.
+              코드만 남기는 게 아니라, 왜 그렇게 만들었는지도 함께 기록하려고 합니다.
+            </p>
+          </article>
+
+          <article class="card about-card reveal">
+            <h3>🎯 목표</h3>
+            <p>
+              이벤트 → 상태 변화 → 화면 렌더링으로 이어지는 흐름을 확실히 익혀서,
+              다음 단계인 React 학습으로 자연스럽게 넘어가는 것이 목표예요.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills: 기술 스택 영역 -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <h2 class="section-title reveal" id="skills-title">기술</h2>
+        <p class="section-subtitle reveal">현재 학습 중이거나 사용해 본 기술들 (숙련도는 학습 단계 기준이에요)</p>
+
+        <div class="skills-grid">
+          <article class="card skill-card reveal">
+            <div class="skill-head">
+              <h3>HTML5</h3>
+              <span class="skill-level">학습 중</span>
+            </div>
+            <p>시맨틱 태그로 문서 구조를 의미 있게 나누는 연습을 하고 있어요.</p>
+            <div class="skill-bar" role="img" aria-label="HTML5 숙련도 60퍼센트">
+              <span class="skill-fill level-60"></span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="skill-head">
+              <h3>CSS3</h3>
+              <span class="skill-level">학습 중</span>
+            </div>
+            <p>Flexbox와 Grid, 반응형 레이아웃, CSS 변수와 다크 모드를 익히고 있어요.</p>
+            <div class="skill-bar" role="img" aria-label="CSS3 숙련도 55퍼센트">
+              <span class="skill-fill level-55"></span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="skill-head">
+              <h3>JavaScript</h3>
+              <span class="skill-level">학습 중</span>
+            </div>
+            <p>DOM 조작, 이벤트 처리, fetch와 async/await로 API 데이터를 다루고 있어요.</p>
+            <div class="skill-bar" role="img" aria-label="JavaScript 숙련도 50퍼센트">
+              <span class="skill-fill level-50"></span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="skill-head">
+              <h3>Git &amp; GitHub</h3>
+              <span class="skill-level">입문</span>
+            </div>
+            <p>버전 관리와 협업의 기초를 배우며 미션 결과물을 저장소에 쌓고 있어요.</p>
+            <div class="skill-bar" role="img" aria-label="Git과 GitHub 숙련도 40퍼센트">
+              <span class="skill-fill level-40"></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects: GitHub API로 저장소를 동적으로 불러오는 영역 -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 class="section-title reveal" id="projects-title">프로젝트</h2>
+        <p class="section-subtitle reveal">
+          GitHub API로 <a href="https://github.com/masan-goguma" target="_blank" rel="noopener noreferrer">@masan-goguma</a>의
+          저장소를 실시간으로 불러옵니다.
+        </p>
+
+        <div class="project-filters reveal" id="project-filters" role="group" aria-label="언어별 프로젝트 필터"></div>
+
+        <div class="project-status" id="project-status" aria-live="polite"></div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact: 연락 폼 영역 -->
+    <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 class="section-title reveal" id="contact-title">연락</h2>
+        <p class="section-subtitle reveal">
+          궁금한 점이 있으면 아래 폼으로 남겨 주세요.
+          GitHub에서도 만날 수 있어요:
+          <a href="https://github.com/masan-goguma" target="_blank" rel="noopener noreferrer">github.com/masan-goguma</a>
+        </p>
+
+        <form class="contact-form card reveal" id="contact-form" novalidate>
+          <div class="form-field">
+            <label for="contact-name">이름 <span class="required" aria-hidden="true">*</span></label>
+            <input type="text" id="contact-name" name="name" autocomplete="name"
+                   placeholder="이름을 입력해 주세요" aria-describedby="error-name">
+            <p class="field-error" id="error-name" aria-live="polite"></p>
+          </div>
+
+          <div class="form-field">
+            <label for="contact-email">이메일 <span class="required" aria-hidden="true">*</span></label>
+            <input type="email" id="contact-email" name="email" autocomplete="email"
+                   placeholder="name@example.com" aria-describedby="error-email">
+            <p class="field-error" id="error-email" aria-live="polite"></p>
+          </div>
+
+          <div class="form-field">
+            <label for="contact-message">메시지 <span class="required" aria-hidden="true">*</span></label>
+            <textarea id="contact-message" name="message" rows="5"
+                      placeholder="메시지를 입력해 주세요" aria-describedby="error-message"></textarea>
+            <p class="field-error" id="error-message" aria-live="polite"></p>
+          </div>
+
+          <button class="btn btn-primary btn-submit" type="submit">메시지 보내기</button>
+          <p class="form-success" id="form-success" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">masan-goguma</p>
+      <p>코디세이 경남 · AI/SW 도구학습 미션 1-1 결과물</p>
+      <p>
+        <a href="https://github.com/masan-goguma/codyssey" target="_blank" rel="noopener noreferrer">저장소 보기</a>
+        ·
+        <a href="#hero">맨 위로</a>
+      </p>
+      <p class="footer-copy">© <span id="footer-year">2026</span> masan-goguma. 순수 HTML/CSS/JavaScript로 만들었습니다.</p>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scroll-top" type="button" aria-label="맨 위로 이동">
+    <span aria-hidden="true">↑</span>
+  </button>
+</body>
+</html>
