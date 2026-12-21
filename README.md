@@ -1,4 +1,4 @@
-# masan-goguma 포트폴리오
+# hypertokki 포트폴리오
 
 코디세이 경남 **AI/SW 도구학습 (AI/SW Basic)** 과정의 미션 결과물을 차곡차곡 쌓는 저장소입니다.
 첫 번째 미션으로, 프레임워크나 외부 라이브러리 없이 **순수 HTML / CSS / JavaScript**만으로
